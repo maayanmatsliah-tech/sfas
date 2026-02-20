@@ -23,7 +23,7 @@ graph = [
 ![Input Graph](https://github.com/ariematsliah-princeton/sfas/raw/main/static/ex_graph_orig.png)
 ```
 from sfas import greedy
-ouput = greedy.compute_order(graph)
+output = greedy.compute_order(graph)
 ```
 #### output
 ```
